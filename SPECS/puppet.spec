@@ -201,7 +201,6 @@ install -Dp -m0755 %{confdir}/client.init %{buildroot}%{_initrddir}/puppet
 
 #install -Dp -m0644 %{confdir}/auth.conf %{buildroot}%{_sysconfdir}/puppet/auth.conf
 install -Dp -m0644 %{confdir}/puppet.conf %{buildroot}%{_sysconfdir}/puppet/puppet.conf
-install -Dp -m0644 ext/redhat/logrotate %{buildroot}%{_sysconfdir}/logrotate.d/puppet
 
 # Note(hguemar): Conflicts with config file from hiera package
 rm %{buildroot}%{_sysconfdir}/puppet/hiera.yaml
@@ -220,7 +219,6 @@ install -Dpv -m0755 %{SOURCE2} \
 install -d %{buildroot}%{_datadir}/%{name}
 cp -a ext/ %{buildroot}%{_datadir}/%{name}
 
-chmod 0755 %{buildroot}%{_datadir}/%{name}/ext/regexp_nodes/regexp_nodes.rb
 
 # Install wrappers for SELinux
 install -Dp -m0755 %{SOURCE4} %{buildroot}%{_bindir}/start-puppet-agent
@@ -255,7 +253,6 @@ mkdir -p %{buildroot}%{puppet_libdir}/puppet/vendor_modules
 %if 0%{?fedora} >= 15
 %{_tmpfilesdir}/%{name}.conf
 %endif
-%config(noreplace) %{_sysconfdir}/logrotate.d/puppet
 %dir %{_sysconfdir}/NetworkManager
 %dir %{_sysconfdir}/NetworkManager/dispatcher.d
 %{_sysconfdir}/NetworkManager/dispatcher.d/98-puppet
