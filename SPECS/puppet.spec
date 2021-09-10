@@ -152,7 +152,7 @@ rm -rf lib/puppet/vendor/pathspec
 # Note(hguemar): remove unrelated OS/distro specific folders
 # These mess-up with RPM automatic dependencies compute by adding
 # unnecessary deps like /sbin/runscripts
-rm -r ext/{debian,freebsd,gentoo,ips,osx,solaris,suse,windows}
+rm -r ext/{debian,osx,solaris,suse,windows}
 rm ext/redhat/*.init
 rm ext/{build_defaults.yaml,project_data.yaml}
 
