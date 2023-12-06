@@ -1,0 +1,11 @@
+258fc81973ecf6e2a76bfb4f7104a9899fc40b9c  SOURCES/puppet-7.27.0.tar.gz
+a4770120e582769dbec805147531d57aa1c00261  SOURCES/puppetlabs-augeas_core-1.4.0.tar.gz
+0b953afe6275bad1f85d945f0b9d5bd76e75336f  SOURCES/puppetlabs-cron_core-1.2.0.tar.gz
+18c53785f41e99d67110294019f71fe84f4b8d45  SOURCES/puppetlabs-host_core-1.2.0.tar.gz
+c4d024fd03fe97def7e8a5e48f852ac64d80da38  SOURCES/puppetlabs-mount_core-1.2.0.tar.gz
+73fc71dc381ac4970404ddf36dfd00a163e90b7e  SOURCES/puppetlabs-scheduled_task-3.1.1.tar.gz
+c4a39657805a821815cf63f9c34583e0570d78f8  SOURCES/puppetlabs-selinux_core-1.3.0.tar.gz
+0a86757def3782643e97dd1cfbcddb2383a48c1c  SOURCES/puppetlabs-sshkeys_core-2.4.0.tar.gz
+e608673232e4516cc10f7268eab0f381f2cadbf4  SOURCES/puppetlabs-yumrepo_core-1.2.0.tar.gz
+ed781289a645ab8d019658a3a7b1d951a7684a84  SOURCES/puppetlabs-zfs_core-1.4.0.tar.gz
+d651489e0280fde1b3a409a192feaa8b8a39eaa3  SOURCES/puppetlabs-zone_core-1.1.0.tar.gz
