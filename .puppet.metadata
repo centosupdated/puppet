@@ -1,4 +1,5 @@
 679edace7c4b45a79a8f086685ac5e6b2d0b8151  SOURCES/puppet-8.6.0.tar.gz
+280b526f1e4d86a28084964a80a55d43713873ff  SOURCES/puppet-8.6.0.tar.gz.asc
 a4770120e582769dbec805147531d57aa1c00261  SOURCES/puppetlabs-augeas_core-1.4.0.tar.gz
 2d1c5f0384c17646f4df16f4fca40ff5b869b26f  SOURCES/puppetlabs-cron_core-1.2.1.tar.gz
 18c53785f41e99d67110294019f71fe84f4b8d45  SOURCES/puppetlabs-host_core-1.2.0.tar.gz
